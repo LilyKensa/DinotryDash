@@ -3,7 +3,7 @@ import pygame
 import map
 import player
 
-debug = True
+debug = False
 groundHeight = 500
 
 screenW: int

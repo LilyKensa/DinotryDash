@@ -61,7 +61,7 @@ class Player:
         self.xv += direction * self.speed * (self.crouchSpeed if self.crouching else 1)
         
       if (vars.tickCount - self.groundTick <= self.coyote or 0 < self.jumpCounter < 10)\
-      and utils.keys.isPressed(pygame.K_UP) and not self.noMove:
+      and utils.keys.isPressed(pygame.K_UP, pygame.K_SPACE) and not self.noMove:
         self.groundTick = -9999
         self.jumpCounter += 1
       else:

@@ -13,8 +13,8 @@ def iOnKeyUp(ev: pygame.event.Event):
 def iPreTick():
   onceKeys.clear()
 
-def isPressed(k: int):
-  return k in keys
+def isPressed(*q: tuple[int]):
+  return any(k in keys for k in q)
 
 def isPressedOnce(k: int):
   return k in onceKeys
